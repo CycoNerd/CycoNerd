@@ -1,3 +1,5 @@
+<p align="center"><img src="./cyconerd-banner.svg" alt="CycoNerd" width="100%"></p>
+
 ## 👋 Welcome to CycoNerd’s Profile
 
 I’m a full-time student and multi-disciplinary technologist passionate about **innovation, security, and justice**.
