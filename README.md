@@ -2,7 +2,13 @@
 
 ## 👋 Welcome to CycoNerd’s Profile
 
-I’m a full-time student and multi-disciplinary technologist passionate about **innovation, security, and justice**.
+I’m a full-time STEAM student and multi-disciplinary technologist passionate about:
+ - freedom from oppression
+ - technology that helps people
+ - knowledge that empowers people
+ - safety and security that protects people
+ - creativity that acknowledges our shared humanity
+
 
 🎓 Currently pursuing a **double major in Computer Science & Business Administration (Information Systems)**  
 📚 Also minoring in **AI for Business Applications**  
@@ -30,29 +36,24 @@ I’m a full-time student and multi-disciplinary technologist passionate about *
 
 ---
 
-## 🤝 Looking to Collaborate On
-A future project using **AI to support incarcerated individuals seeking parole**—designed ethically, securely, and with privacy at its core.
-
----
-
 ## 📡 How to Connect
 
 - 💬 **Discord**: `cyconerd` (Display name: *CycoNerd*)  
 - 🎥 **YouTube**: [CycoNerd on YouTube](https://www.youtube.com/channel/UCEB6S6OzTXJyPtIYD8Kiysg)  
 - 🔧 **GitHub**: [github.com/CycoNerd](https://github.com/CycoNerd)  
-*(Other channels will be announced soon)*
+*(Other channels will be announced eventually.)*
 
 ---
 
 ## 🔁 Mission
-To design technology that empowers, protects, and defends.
-To build systems that are smarter—and people who are freer.
-To bring bold ideas, inventions, and innovations into the world by thinking far beyond the box.
-To engineer trustworthy, reliable systems that uphold privacy, security, and personal agency by design.
+To design technology that empowers and protects people.
+To build systems that are smarter, and people who are freer.
+To boldy bring forth new ideas, useful inventions, clever innovations, and powerful automations.
+To engineer trustworthy and reliable systems that uphold freedom, privacy, and security by design.
 
 ---
 
-*🛡️ No personal identifiers included—this profile represents my public-facing brand only.*
+*🛡️ No personal identifiers included; this profile represents my public-facing brand only.*
 
 <!---
 CycoNerd/CycoNerd is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
